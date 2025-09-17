@@ -1,0 +1,36 @@
+class SharedPreferenceKeys {
+  static const String mobileNo = 'mobileNo';
+  static const String mobileOtp = 'mobileOtp';
+  static const String email = 'email';
+  static const String emailOtp = 'emailOtp';
+  static const String uniqueId = 'UniqueId';
+  static const String deviceId = 'deviceId';
+  static const String trueCopyTranNo = 'trueCopyTranNo';
+  static const String isMobileOtpSent = 'isMobileOtpSent';
+  static const String isEmailOtpSent = 'isEmailOtpSent';
+  static const String isMobileVerified = 'isMobileVerified';
+  static const String isProfileUpdated = 'isProfileUpdated';
+  static const String isEmailVerified = 'isEmailVerified';
+  static const String isUserOnboarded = 'isUserOnboarded';
+  static const String isUserAcceptedTnC = 'isUserAcceptedTnC';
+  static const String userName = 'username';
+  static const String firstName = 'firstName';
+  static const String lastName = 'lastName';
+  static const String pincode = 'pincode';
+  static const String webImgUrl = 'webImgUrl';
+  static const String imagePath = 'imagePath';
+  static const String agreementDocPdfPath = 'agreementDocPdfPath';
+  static const String uploadSuccess = 'uploadSuccess';
+  static const String isEntity = 'isEntity';
+  static const String signatoryType = 'SignatoryType';
+  static const String fullName = 'fullName';
+  static const String docDetailsTab = 'docDetailsTab';
+  static const String tpCode = 'tpCode';
+  static const String userCode = 'userCode';
+  static const String paymentMethod = 'paymentMethod';
+  static const String profileImageUrl = 'profileImageUrl';
+  static const String isFromDeeplink = 'isFromDeeplink';
+  static const String appOpenedForFirstTime = 'appOpenedForFirstTime';
+  static const String isPopulatedFromFirstParty = 'populatedFromFirstParty';
+  static const String isPopulatedFromSecondParty = 'populatedFromSecondParty';
+}

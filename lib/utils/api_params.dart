@@ -1,0 +1,32 @@
+class ApiBodyKey {
+  static const mobileNo = 'mobileNumber';
+  static const username = 'username';
+  static const password = 'password';
+  static const otp = 'Otp';
+  static const email = 'email';
+  static const type = 'Type';
+  static const fullName = 'fullName';
+  static const dob = 'dob';
+  static const sendTo = 'SendTo';
+  static const address = 'address';
+  static const pincode = 'pincode';
+  static const gender = 'gender';
+  static const uniqueID = 'UniqueId';
+  static const tranActive = 'tranActive';
+  static const userCode = "UserCode";
+  static const stateCode = "stateCode";
+  static const digitalCode = "digitalCode";
+  static const articleDigitalCode = "ArticleDigitalCode";
+  static const considerationPrice = "ConsiderationPrice";
+  static const trueCopyTranNo = "trueCopyTranNo";
+  static const documentDescription = "DocumentDescription";
+  static const userPhotoBase64 = 'userPhotoBase64';
+  static const userPhotoFilePath = 'UserPhotoFilePath';
+  static const docId = 'docId';
+  static const participantId = 'participantId';
+  static const eStampESignMode = 'EStampESignMode';
+  static const ddeUniqueId = 'ddeUniqueId';
+  static const DDEUniqueId = 'DDEUniqueId';
+  static const stampDutyAmount = 'StampDutyAmount';
+  static const tranNo = 'TranNo';
+}

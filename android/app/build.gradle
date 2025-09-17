@@ -1,0 +1,94 @@
+import java.util.Properties
+import java.io.FileInputStream
+
+plugins {
+//    id "com.android.application"
+//    id "kotlin-android"
+//    id "dev.flutter.flutter-gradle-plugin"
+//    id 'com.google.gms.google-services'
+    id "com.android.application"
+    id "org.jetbrains.kotlin.android"
+    id "dev.flutter.flutter-gradle-plugin"
+    id 'com.google.gms.google-services'
+}
+
+def keystoreProperties = new Properties()
+def keystorePropertiesFile = rootProject.file("key.properties")
+if (keystorePropertiesFile.exists()) {
+    keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
+}
+
+android {
+    namespace = "com.cms.reachmyindia"
+    compileSdk = 35
+    ndkVersion = "28.0.13004108"
+
+    defaultConfig {
+        applicationId = "com.cms.reachmyindia"
+//        minSdk = flutter.minSdkVersion
+        minSdk = 33
+        targetSdk = 35
+        versionCode = 1
+        versionName = '1.4'
+        multiDexEnabled = true
+    }
+
+    compileOptions {
+//        sourceCompatibility = JavaVersion.VERSION_1_8
+//        targetCompatibility = JavaVersion.VERSION_1_8
+        //Todo: Shubham IDE fixes
+        coreLibraryDesugaringEnabled true
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_17.toString()
+//        jvmTarget = JavaVersion.VERSION_1_8.toString()
+    }
+
+    lintOptions {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+
+    buildTypes {
+        release {
+            shrinkResources false
+            minifyEnabled false
+            // Remove signingConfig to skip JKS
+            // signingConfig = signingConfigs.release
+        }
+    }
+}
+
+dependencies {
+    // Multidex support
+    implementation 'androidx.multidex:multidex:2.0.1'
+
+    //Commenting for now to remove an error regarding flutter_embedding_debug
+//    implementation 'io.flutter:flutter_embedding_debug:1.0.0'
+    //Todo:for release
+//    implementation 'io.flutter:flutter_embedding_release:1.0.0'
+
+    // AndroidX libraries
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+
+    // PayU Checkout
+    implementation 'in.payu:payu-checkout-pro-ui:1.3.3'
+
+    // Core library desugaring for Java 17
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.4'
+
+    // Firebase
+    implementation platform('com.google.firebase:firebase-bom:33.16.0')
+    implementation 'com.google.firebase:firebase-analytics'
+}
+
+configurations.all {
+    exclude group: 'com.tekartik.sqflite', module: 'sqflite_android'
+}
+
+flutter {
+    source = "../.."
+}

@@ -1,0 +1,53 @@
+buildscript {
+//    ext.kotlin_version = '1.9.0'
+    ext.kotlin_version = '2.2.0'
+
+    repositories {
+        google()
+        mavenCentral()
+    }
+
+    dependencies {
+        classpath "com.android.tools.build:gradle:8.5.0"
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+        // Uncomment if needed:
+        // classpath 'com.android.tools.build:gradle:7.0.2'
+    }
+}
+
+plugins {
+    id 'com.google.gms.google-services' version '4.4.3' apply false
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url "https://plugins.gradle.org/m2/" }
+    }
+}
+
+rootProject.buildDir = "../build"
+
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+
+    afterEvaluate { project ->
+        if (project.hasProperty('android')) {
+            project.android {
+                // Set namespace if not already defined
+                if (!project.android.hasProperty('namespace') || project.android.namespace == null) {
+                    namespace project.group
+                }
+
+                // Set compile SDK and build tools version
+                compileSdkVersion 35
+                buildToolsVersion "27.0.2"
+            }
+        }
+    }
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}

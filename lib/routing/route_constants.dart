@@ -1,0 +1,62 @@
+class PathName {
+  static const String splash = '/';
+  static const String onBoarding = '/onBoarding';
+  static const String login = '/login';
+  static const String verifyOtp = '/verifyOtp';
+  static const String addProfile = '/addProfile';
+  static const String signUp = '/signup';
+  static const String tnc = '/tnc';
+  static const String home = '/home';
+  static const String documentDetails = '/documentDetails';
+  static const String dashboard = '/dashboard';
+  static const String signatoryDetails = '/signatoryDetails';
+  static const String ddeChargesPaymentPage = '/ddeChargesPaymentScreen';
+  static const String partyDetails = '/partyDetails';
+  static const String stampPaperDetails = '/stampPaperDetails';
+  static const String entityDetails = '/entityDetails';
+  static const String transactionStatusView = '/transactionStatusView';
+  static const String webviewPage = '/webviewPage';
+  static const String instructionsPage = '/instructionsPage';
+  static const String mobileAuthenticationView = '/mobileAuthenticationView';
+  static const String mobileSignUp = '/mobileSignUp';
+  static const String editProfileView = '/editProfileView';
+  static const String changeEmailView = '/changeEmailView';
+  static const String settingsView = '/settingsView';
+  static const String faqView = '/faqView';
+  static const String helpUsToImproveView = '/helpUsToImproveView';
+  static const String ddePendingListView = '/ddePendingListView';
+  static const String transactionDetailsView = '/transactionDetailsView';
+  static const String rmiBottomNavigationBar = '/rmiBottomNavigationBar';
+  static const String paymentGatewayChargesView = '/paymentGatewayChargesView';
+  static const String transactionHistoryDetailsView = '/transactionHistoryDetailsView';
+  static const String sampleDocumentView = '/sampleDocumentView';
+  static const String supportView = '/supportView';
+  // static const String partyDetails = '/partyDetails';
+}
+
+class RouteName {
+  static const String splashScreen = 'splash';
+  static const String onBoardingScreen = 'onBoarding';
+  static const String loginScreen = 'login';
+  static const String verifyOtpScreen = 'verifyOtp';
+  static const String signUpScreen = 'signup';
+  static const String addProfileScreen = 'addProfile';
+  static const String homeScreen = 'homeScreen';
+  static const String error = 'error';
+  static const String tncScreen = 'tnc';
+  static const String documentDetails = 'documentDetails';
+  static const String dashboardScreen = 'dashboard';
+  static const String ddeChargesPaymentScreen = 'ddeChargesPaymentScreen';
+  static const String partyDetailsScreen = 'partyDetailsScreen';
+  static const String stampPaperDetailScreen = 'stampPaperDetailScreen';
+  static const String entityDetailScreen = 'entityDetailScreen';
+  static const String transactionStatusView = 'transactionStatusView';
+  static const String instructionsPage = 'instructionsPage';
+  static const String mobileAuthenticationView = 'mobileAuthenticationView';
+  static const String ddePendingListView = 'ddePendingListView';
+  static const String transactionDetailsView = 'transactionDetailsView';
+  static const String rmiBottomNavigationBar = 'rmiBottomNavigationBar';
+  static const String paymentGatewayChargesView = 'paymentGatewayChargesView';
+  static const String sampleDocumentView = 'sampleDocumentView';
+  // static const String partyDetailsScreen = 'partyDetailsScreen';
+}
